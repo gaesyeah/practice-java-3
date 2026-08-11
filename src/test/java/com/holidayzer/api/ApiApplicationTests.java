@@ -1,4 +1,4 @@
-package com.holydayzer.api;
+package com.holidayzer.api;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

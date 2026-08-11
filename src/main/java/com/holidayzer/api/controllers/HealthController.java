@@ -1,4 +1,4 @@
-package com.holydayzer.api;
+package com.holidayzer.api.controllers;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
