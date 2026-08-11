@@ -1,4 +1,4 @@
-package com.holidayzer.api.model;
+package com.holidayzer.api.models;
 
 public class Holiday {
   private String date;

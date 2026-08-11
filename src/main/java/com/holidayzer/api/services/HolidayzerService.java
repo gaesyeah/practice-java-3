@@ -5,7 +5,7 @@ import java.util.List;
 
 import org.springframework.stereotype.Service;
 
-import com.holidayzer.api.model.Holiday;
+import com.holidayzer.api.models.Holiday;
 
 @Service
 public class HolidayzerService {
