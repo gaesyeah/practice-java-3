@@ -12,6 +12,10 @@ public class HolidayzerService {
   private List<Holiday> holidays = new ArrayList<>();
 
   public HolidayzerService() {
+    fillHolidays();
+  }
+
+  private void fillHolidays() {
     this.holidays.add(new Holiday("01-01-2024", "Confraternização Mundial"));
     this.holidays.add(new Holiday("12-02-2024", "Carnaval"));
     this.holidays.add(new Holiday("13-02-2024", "Carnaval"));
@@ -27,7 +31,7 @@ public class HolidayzerService {
     this.holidays.add(new Holiday("25-12-2024", "Natal"));
   }
 
-  public List<Holiday> getAll() {
+  public List<Holiday> readAll() {
     return List.copyOf(this.holidays);
   }
 
